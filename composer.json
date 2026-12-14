@@ -10,11 +10,11 @@
         "spryker-shop/product-offer-shopping-list-widget": "^1.0.0",
         "spryker/product-offer-shopping-list": "^1.1.0",
         "spryker/product-offer-shopping-list-data-import": "^0.1.0",
-        "spryker/shopping-list": "^4.20.0"
+        "spryker/shopping-list": "^4.21.0"
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "202610.x-dev"
+            "dev-master": "202612.x-dev"
         }
     }
 }
